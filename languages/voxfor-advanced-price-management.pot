@@ -1,0 +1,401 @@
+# Copyright (C) 2023 Voxfor Advanced Price Management
+# This file is distributed under the same license as the Voxfor Advanced Price Management package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Voxfor Advanced Price Management 1.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/voxfor-advanced-price-management\n"
+"POT-Creation-Date: 2023-07-01 12:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2023-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#: voxfor-advanced-price-management.php:25
+msgid "The \"Voxfor Advanced Price Management For WooCommerce\" plugin requires WooCommerce to be installed and activated."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:53 voxfor-advanced-price-management.php:54
+msgid "Voxfor Advanced Price Management"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:73
+msgid "Settings"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:76
+msgid "CSV Import"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:79
+msgid "Direct Update"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:94
+msgid "Price Calculation Settings"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:95
+msgid "Configure the markup and VAT percentages for price calculations."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:102
+msgid "Markup Percentage (%):"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:106
+msgid "Enter the markup percentage to be added to the base price (e.g., 12 for 12%)"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:112
+msgid "VAT Percentage (%):"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:116
+msgid "Enter the VAT percentage to be added after markup (e.g., 18 for 18%)"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:122
+msgid "Price Calculation Preview:"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:123
+msgid "Base Price: 100"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:124
+msgid "After %s%% Markup: %s"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:125
+msgid "After %s%% VAT: %s"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:126
+msgid "Final Price (rounded up): "
+msgstr ""
+
+#: voxfor-advanced-price-management.php:129
+msgid "Save Settings"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:160
+msgid "Upload a CSV file with \"SKU\" and \"Catalog Price\" columns. Supports both simple products and variable product variations. Prices will be updated after adding %s%% markup and then %s%% VAT, with the final price rounded up to the nearest whole number."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:181
+msgid "Direct Price Update"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:182
+msgid "Select products to update their prices. Base prices will be updated after adding %s%% markup and then %s%% VAT, with the final price rounded up to the nearest whole number."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:188
+msgid "Select All"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:190
+msgid "Unselect All"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:195
+msgid "Select"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:197
+msgid "Product Name"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:198
+msgid "SKU"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:199
+msgid "Type"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:200
+msgid "Current Price"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:201
+msgid "New Base Price"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:202
+msgid "Calculated Final Price"
+msgstr ""
+
+msgid "Generate SKUs for products without SKU (existing SKUs will not be modified)"
+msgstr ""
+
+msgid "This will create unique SKUs for products that currently have no SKU. Products with existing SKUs will not be affected."
+msgstr ""
+
+msgid "(Generated)"
+msgstr ""
+
+msgid "No SKU"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:205
+msgid "No products found."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:220
+msgid "Update Selected Products"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:250
+msgid "No SKU"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:276
+msgid "No products selected for update."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:286
+msgid "Product ID %d"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:289
+msgid "Product not found."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:298
+msgid "Base price must be greater than 0."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:64
+msgid "Update Prices from CSV - Voxfor"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:65
+msgid "Upload a CSV file with \"SKU\" and \"Catalog Price\" columns. Supports both simple products and variable product variations. Prices will be updated after adding 12% markup and then 18% VAT, with the final price rounded up to the nearest whole number."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:66
+msgid "Note:"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:66
+msgid "It is recommended to backup your database before performing the update."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:73
+msgid "Select CSV File:"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:80
+msgid "Upload and Update Prices"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:95
+msgid "Security error. Please try again."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:100
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:114
+msgid "Invalid file type (%s) or file name (%s) not suitable. Please upload CSV files only."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:133
+msgid "File is too large (according to php.ini settings)."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:134
+msgid "File is too large (according to form settings)."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:135
+msgid "File was uploaded partially."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:136
+msgid "Missing temporary directory."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:137
+msgid "Failed to write file."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:138
+msgid "PHP extension stopped the file upload."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:140
+msgid "An unknown error occurred during file upload."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:151
+msgid "No file selected for upload."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:171
+msgid "Could not read the header row in the CSV file or it is empty."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:190
+msgid "The CSV file must contain columns: %s. Please check the file and try again. Found headers: %s"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:209 voxfor-advanced-price-management.php:223 voxfor-advanced-price-management.php:236 voxfor-advanced-price-management.php:252 voxfor-advanced-price-management.php:265 voxfor-advanced-price-management.php:278 voxfor-advanced-price-management.php:288
+msgid "Row %d"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:211
+msgid "Invalid number of columns in row."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:225
+msgid "Empty SKU."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:235
+msgid "Empty price in CSV file."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:238
+msgid "Duplicate SKU in file. Already updated from row %d."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:254
+msgid "Invalid price: \"%s\""
+msgstr ""
+
+#: voxfor-advanced-price-management.php:267
+msgid "Price must be greater than 0. Found: %s"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:280
+msgid "No product found with this SKU."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:290
+msgid "Error loading product (ID: %d)."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:316
+msgid "Unable to open the file for reading."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:334
+msgid "Successfully updated %d products!"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:338
+msgid "Updated Products:"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:343 voxfor-advanced-price-management.php:379
+msgid "Identifier"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:344
+msgid "ID"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:345
+msgid "Product Name"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:346 voxfor-advanced-price-management.php:380
+msgid "SKU"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:347 voxfor-advanced-price-management.php:382
+msgid "Original Price in File"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:348
+msgid "Price After 12%"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:349
+msgid "Final Price Including VAT"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:350
+msgid "Previous Price on Site"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:371
+msgid "Skipped %d products!"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:375
+msgid "Products Not Updated:"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:381
+msgid "Skip Reason"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:383
+msgid "Calculated Price (if calculated)"
+msgstr ""
+
+#: voxfor-advanced-price-management.php:384
+msgid "Previous Price on Site (if found)"
+msgstr ""
+
+msgid "CSV File Format Example:"
+msgstr ""
+
+msgid "Your CSV file should look like this:"
+msgstr ""
+
+msgid "CSV File Format Example"
+msgstr ""
+
+msgid "Requirements:"
+msgstr ""
+
+msgid "First row must contain column headers: \"SKU\" and \"Catalog Price\""
+msgstr ""
+
+msgid "SKU column should match your product SKUs exactly"
+msgstr ""
+
+msgid "Catalog Price should be numeric values only (no currency symbols)"
+msgstr ""
+
+msgid "Save the file as CSV format (.csv)"
+msgstr ""
+
+msgid "Variable products cannot be updated directly. Update their variations instead."
+msgstr ""
+
+msgid "Price Increase"
+msgstr ""
+
+msgid "This product has already been updated in this session."
+msgstr ""
+
+msgid "%d product updated in this session"
+msgid_plural "%d products updated in this session"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Clear Session"
+msgstr ""
+
+msgid "Are you sure you want to clear the session? This will allow you to update all products again."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:320
+msgid "Variable product found but SKU should belong to a variation. Please use variation SKUs."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:330
+msgid "Unsupported product type: %s. Only simple products and variations are supported."
+msgstr ""
+
+#: voxfor-advanced-price-management.php:445
+msgid "No processing results found. The operation may have failed or there may be an issue with the uploaded file."
+msgstr ""
