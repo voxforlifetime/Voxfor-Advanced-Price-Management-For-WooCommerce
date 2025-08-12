@@ -1,147 +1,165 @@
-Transform your WooCommerce pricing workflow with advanced CSV import/export, bulk updates, intelligent markup calculations, and professional price management tools.
+# Voxfor Advanced Price Management for WooCommerce
 
-== Description ==
+**Transform your WooCommerce pricing workflow with advanced CSV import/export, bulk updates, intelligent markup calculations, and professional price management tools.**
 
-Voxfor Advanced Price Management For WooCommerce is the ultimate solution for store owners, wholesalers, and retailers who need powerful, flexible, and efficient pricing workflows. Whether you're managing hundreds or thousands of products, this plugin streamlines your pricing operations with professional-grade tools.
+[![WordPress Plugin](https://img.shields.io/badge/WordPress-Plugin-blue.svg)](https://wordpress.org/plugins/voxfor-advanced-price-management-for-woocommerce/)
+[![WooCommerce Compatible](https://img.shields.io/badge/WooCommerce-8.0%2B-96588a.svg)](https://woocommerce.com/)
+[![PHP Version](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg)](https://php.net/)
 
-Perfect for:
-* E-commerce stores with large product catalogs
-* Wholesale businesses with complex pricing structures
-* Retailers managing seasonal price adjustments
-* Distributors handling multiple supplier price lists
-* International stores requiring VAT/tax calculations
+## 🔗 Quick Links
 
-Transform your pricing workflow from manual, time-consuming updates to automated, intelligent price management. Say goodbye to spreadsheet headaches and hello to streamlined pricing operations that save hours of work while reducing errors.
+- [🌐 Official Website](https://www.voxfor.com/voxfor-advanced-price-management-for-woocommerce.php)
+- [📥 Download Plugin](https://wordpress.org/plugins/voxfor-advanced-price-management-for-woocommerce/)
+- [📖 Documentation](https://www.voxfor.com/voxfor-advanced-price-management-for-woocommerce.php#documentation)
+- [🎥 Watch Full Video Guide](https://www.youtube.com/watch?v=quWNwQClFKw)
 
-The plugin features a modern, intuitive interface that makes complex pricing operations simple and efficient. With real-time previews, intelligent calculations, and comprehensive reporting, you'll have complete control over your product pricing strategy.
+## 📸 Plugin Screenshots
 
-= Resources =
+### Main Dashboard Interface
+![Plugin Dashboard](https://ps.w.org/voxfor-advanced-price-management-for-woocommerce/assets/Screenshot-1.png?rev=3341617)
 
-- [Official Website](https://www.voxfor.com/voxfor-advanced-price-management-for-woocommerce.php)
-- [Documentation](https://www.voxfor.com/voxfor-advanced-price-management-for-woocommerce.php#documentation)
-- [Watch Full Video Guide](https://www.youtube.com/watch?v=quWNwQClFKw)
+### CSV Import/Export Feature
+![CSV Import Export](https://ps.w.org/voxfor-advanced-price-management-for-woocommerce/assets/Screenshot-2.png?rev=3341617)
 
-== Key Features ==
+### Direct Product Management
+![Direct Product Management](https://ps.w.org/voxfor-advanced-price-management-for-woocommerce/assets/Screenshot-3.png?rev=3341617)
 
-🚀 Advanced CSV Management
-* Drag & drop CSV import with intelligent file validation
-* Comprehensive CSV export functionality for backup and analysis
-* Support for UTF-8 encoding and international characters
-* Smart error detection and detailed processing reports
+### Price Calculation Preview
+![Price Calculation](https://ps.w.org/voxfor-advanced-price-management-for-woocommerce/assets/Screenshot-4.png?rev=3341617)
 
-💼 Direct Product Management
-* Intuitive bulk selection interface with search and filtering
-* Real-time price calculation with live preview
-* Support for simple products and variable product variations
-* Professional tabbed interface for organized workflow
+### Settings and Configuration
+![Settings Panel](https://ps.w.org/voxfor-advanced-price-management-for-woocommerce/assets/Screenshot-5.png?rev=3341617)
 
-🧮 Intelligent Price Calculations
-* Configurable markup percentages with instant preview
-* Flexible VAT/tax calculations for international compliance
-* Real-time formula display showing calculation breakdown
-* Price increase tracking and session-based change monitoring
+## 🌟 Overview
 
-⚡ Smart Product Handling
-* Intelligent SKU generation and matching algorithms
-* Automatic detection of product types (simple/variable/grouped)
-* Session tracking to prevent accidental duplicate updates
-* Support for WooCommerce High-Performance Order Storage (HPOS)
+Voxfor Advanced Price Management for WooCommerce is the ultimate pricing solution for store owners, wholesalers, and retailers who demand powerful, flexible, and efficient pricing workflows. Whether you're managing hundreds or thousands of products, this plugin revolutionizes your pricing operations with enterprise-grade tools.
 
-🎨 Professional User Experience
-* Modern, responsive interface design
-* Clear visual feedback and progress indicators
-* Comprehensive error handling with helpful guidance
-* Full internationalization and translation-ready support
+**Perfect for:**
+- 🏪 E-commerce stores with extensive product catalogs
+- 🏭 Wholesale businesses with complex pricing structures
+- 🛍️ Retailers managing seasonal price adjustments
+- 📦 Distributors handling multiple supplier price lists
+- 🌍 International stores requiring VAT/tax calculations
 
-== Requirements ==
+Transform your pricing workflow from tedious manual updates to automated, intelligent price management. Eliminate spreadsheet frustrations and embrace streamlined pricing operations that save hours while minimizing errors.
 
-* WordPress version 6.0 or above
-* WooCommerce version 8.0 or above
-* PHP version 7.4 or above
+The plugin features a modern, intuitive interface that simplifies complex pricing operations. With real-time previews, intelligent calculations, and comprehensive reporting, you maintain complete control over your product pricing strategy.
 
-== Installation ==
+## ✨ Key Features
 
-Automatic Installation (Recommended)
-1. Log in to your WordPress admin dashboard
-2. Navigate to Plugins → Add New
+### 🚀 Advanced CSV Management
+- **Drag & Drop Import**: Intelligent file validation with error detection
+- **Comprehensive Export**: Full backup and analysis capabilities
+- **International Support**: UTF-8 encoding for global character sets
+- **Smart Reporting**: Detailed processing reports with error tracking
+
+### 💼 Direct Product Management
+- **Intuitive Bulk Selection**: Advanced search and filtering capabilities
+- **Real-time Calculations**: Live price preview before applying changes
+- **Product Type Support**: Simple products and variable product variations
+- **Professional Interface**: Organized tabbed workflow for efficiency
+
+### 🧮 Intelligent Price Calculations
+- **Configurable Markup**: Percentage-based pricing with instant preview
+- **Flexible VAT/Tax**: International compliance with automated calculations
+- **Formula Transparency**: Real-time breakdown of calculation methods
+- **Change Tracking**: Session-based monitoring of price modifications
+
+### ⚡ Smart Product Handling
+- **Intelligent SKU Management**: Advanced generation and matching algorithms
+- **Product Type Detection**: Automatic identification of simple/variable/grouped products
+- **Session Protection**: Prevents accidental duplicate updates
+- **HPOS Compatibility**: Full support for WooCommerce High-Performance Order Storage
+
+### 🎨 Professional User Experience
+- **Modern Design**: Responsive interface with intuitive navigation
+- **Visual Feedback**: Clear progress indicators and status updates
+- **Comprehensive Error Handling**: Helpful guidance and troubleshooting
+- **Internationalization Ready**: Full translation support for global use
+
+## 📋 System Requirements
+
+- **WordPress**: Version 6.0 or higher
+- **WooCommerce**: Version 8.0 or higher
+- **PHP**: Version 7.4 or higher
+- **Browser**: Modern browsers with JavaScript enabled
+
+## 🚀 Installation
+
+### Automatic Installation (Recommended)
+1. Access your WordPress admin dashboard
+2. Navigate to **Plugins → Add New**
 3. Search for "Voxfor Advanced Price Management"
-4. Click Install Now and then Activate
-5. Go to WooCommerce → Price Management to start using the plugin
+4. Click **Install Now** followed by **Activate**
+5. Go to **WooCommerce → Price Management** to begin
 
-Manual Installation
-1. Download the plugin zip file
-2. Upload the `voxfor-advanced-price-management` folder to the `/wp-content/plugins/` directory
-3. Activate the plugin through the Plugins screen in WordPress
-4. Navigate to WooCommerce → Price Management to configure and start managing prices
+### Manual Installation
+1. Download the plugin ZIP file
+2. Upload the `voxfor-advanced-price-management` folder to `/wp-content/plugins/`
+3. Activate the plugin via the **Plugins** screen in WordPress
+4. Navigate to **WooCommerce → Price Management** to configure
 
-Getting Started
-After installation, you'll find the plugin under WooCommerce → Price Management in your admin menu. The interface provides two main tabs:
-* CSV Import/Export: For bulk price updates via CSV files
-* Direct Management: For selecting and updating individual products directly
+### Getting Started
+After installation, access the plugin through **WooCommerce → Price Management**. The interface provides two primary sections:
+- **CSV Import/Export**: Bulk price updates via CSV files
+- **Direct Management**: Individual product selection and updates
 
-== Frequently Asked Questions ==
+## ❓ Frequently Asked Questions
 
-= What format should the CSV file be? =
+### What CSV format is required?
+The CSV file must include at least two columns: `SKU` and `Catalog Price`. SKUs should match your WooCommerce product SKUs exactly. Additional columns are ignored, allowing you to use existing supplier price lists without modification. UTF-8 encoding is supported for international characters.
 
-The CSV file must contain at least two columns: `SKU` and `Catalog Price`. The SKU column should match your WooCommerce product SKUs exactly. Additional columns are ignored, so you can use existing supplier price lists without modification. The plugin supports UTF-8 encoding for international characters.
+### How do markup and VAT calculations function?
+The plugin uses the formula: `Final Price = (Catalog Price + Markup%) + VAT%`. Configure both percentages in settings with real-time preview before applying changes. Example: $100 catalog price with 20% markup and 10% VAT becomes $132.
 
-= How do markup and VAT calculations work? =
+### Can variable products be updated?
+Yes! The plugin supports both simple products and variable product variations. Update individual variations using their specific SKUs for granular pricing control.
 
-The plugin uses a simple formula: `Final Price = (Catalog Price + Markup%) + VAT%`. You can configure both percentages in the settings, and the plugin shows a real-time preview of calculations before applying changes. For example, with 20% markup and 10% VAT: a $100 catalog price becomes $132.
+### What happens with unmatched SKUs?
+Products with unmatched SKUs are automatically skipped and listed in the detailed report. The plugin only updates existing products, never creates new ones, preserving your catalog structure.
 
-= Can I update variable products? =
+### Can price changes be undone?
+While there's no automatic undo feature, export your current prices via CSV before bulk changes to create a backup for re-import if needed. The plugin tracks products updated during each session.
 
-Yes! The plugin supports both simple products and variable product variations. When working with variable products, you can update individual variations by their specific SKUs, giving you granular control over variant pricing.
+### Is it compatible with other WooCommerce extensions?
+Yes, the plugin integrates seamlessly with standard WooCommerce pricing and most themes/extensions. It supports WooCommerce High-Performance Order Storage (HPOS) and follows WordPress coding standards.
 
-= What happens if a SKU isn't found? =
+### How are international characters handled in SKUs?
+Full UTF-8 encoding support with intelligent SKU generation that converts special characters to URL-friendly formats (e.g., "Ñoño" becomes "nono") while maintaining accurate product matching.
 
-Products with unmatched SKUs are automatically skipped and listed in the detailed report. The plugin never creates new products - it only updates existing ones, ensuring your catalog structure remains intact.
+### Can I preview changes before applying?
+Absolutely! Both CSV import and direct management interfaces provide real-time previews of price calculations, showing exactly what new prices will be before confirmation.
 
-= Can I undo price changes? =
+## 📝 Changelog
 
-While there's no automatic undo feature, we recommend exporting your current prices via CSV before making bulk changes. This creates a backup you can re-import if needed. The plugin also tracks which products were updated during each session.
+### Version 1.1.2
+- ✨ Added session tracking with visual indicators for updated products
+- 🛡️ Prevented duplicate updates during single sessions
+- 📊 Added "Price Increase" column showing calculated increases
+- 🔧 Improved SKU format to lowercase-with-dash (e.g., sing-161)
+- 🎯 Added session counter and manual session clearing
+- 📋 Enhanced CSV import interface with format guidance
+- 🔒 Disabled checkboxes for variable products (only variations editable)
 
-= Is the plugin compatible with other WooCommerce extensions? =
+### Version 1.1.1
+- ⚡ Added WooCommerce High-Performance Order Storage (HPOS) compatibility
+- 🔐 Made base price field non-editable in Direct Update interface
+- 🔍 Filtered out external and grouped products from Direct Update view
 
-Yes, the plugin is designed to work with standard WooCommerce pricing and is compatible with most themes and extensions. It supports WooCommerce High-Performance Order Storage (HPOS) and follows WordPress coding standards.
+### Version 1.1.0
+- ⚙️ Added configurable markup and VAT settings (no longer hardcoded)
+- 🎛️ Added Direct Product Management with selection and tabbed UI
+- 👁️ Enabled real-time calculation and visual preview
+- 🎯 Improved product selection UI with Select All functionality
+- 🔧 Enhanced support for simple and variation products
 
-= How do I handle international characters in SKUs? =
+### Version 1.0.1
+- 🛠️ Improved error handling and CSV compatibility
+- 🌐 Enhanced UTF-8 encoding and variable product support
 
-The plugin fully supports UTF-8 encoding and international characters. It includes intelligent SKU generation that converts special characters to URL-friendly formats (e.g., "Ñoño" becomes "nono") while maintaining product matching accuracy.
+### Version 1.0.0
+- 🎉 Initial release with basic CSV import and variation support
 
-= Can I see a preview before updating prices? =
+---
 
-Absolutely! Both the CSV import and direct management interfaces show real-time previews of price calculations. You can see exactly what the new prices will be before confirming any changes.
-
-== Changelog ==
-
-= 1.1.2 =
-* Added session tracking with visual indication for updated products
-* Prevented duplicate updates during a single session
-* Added "Price Increase" column showing calculated increase
-* Improved SKU format to lowercase-with-dash (e.g., sing-161)
-* Added session counter and manual session clearing
-* Improved CSV import interface with format guidance
-* Disabled checkboxes for variable products (only variations are editable)
-
-= 1.1.1 =
-* Added WooCommerce High-Performance Order Storage (HPOS) compatibility
-* Made base price field non-editable in Direct Update interface
-* Filtered out external and grouped products from Direct Update view
-
-= 1.1.0 =
-* Added configurable markup and VAT settings (no longer hardcoded)
-* Added Direct Product Management with selection and tabbed UI
-* Enabled real-time calculation and visual preview
-* Improved product selection UI and added Select All functionality
-* Support for simple and variation products
-
-= 1.0.1 =
-* Improved error handling and CSV compatibility
-* Enhanced support for UTF-8 encoding and variable products
-
-= 1.0.0 =
-* Initial release with basic CSV import and variation support
-
-= 1.0.1 =
-Improved error handling and UTF-8 encoding support. Recommended update for better compatibility.
+**Ready to revolutionize your WooCommerce pricing workflow?** [Download now](https://wordpress.org/plugins/voxfor-advanced-price-management-for-woocommerce/) and experience professional price management at its finest.
